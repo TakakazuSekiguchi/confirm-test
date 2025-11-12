@@ -1,0 +1,64 @@
+body {
+    color: rgb(177, 160, 111);
+}
+
+.confirm__heading {
+    margin: 20px;
+    text-align: center;
+}
+
+.form {
+    margin: 0 auto;
+    width: 60%;
+    text-align: center;
+}
+
+.confirm-tabel__header {
+    margin: 0 auto;
+    padding: 10px 40px;
+    width: 70%;
+    background-color: rgb(177, 160, 111);
+    color: #fff;
+    text-align: left;
+    border-bottom: 1px solid #fff;
+}
+
+.confirm-tabel__text {
+    /* background-color: yellow; */
+    padding: 10px;
+    width: 500px;
+    display: flex;
+    justify-content: space-between;
+    border: 1px solid rgb(177, 160, 111);
+}
+
+input {
+    border: none;
+    padding: 5px;
+    width: 100%;
+    color: rgb(177, 160, 111);
+}
+
+.confirm-tabel__textarea {
+    height: 100px;
+    line-break: anywhere;
+}
+
+.form__button {
+    margin-top: 30px;
+}
+
+.form__button-submit {
+    width: 80px;
+    margin-right: 20px;
+    padding: 5px;
+    background-color: rgb(96, 88, 61);
+    color: #fff;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+}
+
+.form__button-correction {
+    color: rgb(177, 160, 111);
+}
